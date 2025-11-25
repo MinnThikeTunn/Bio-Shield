@@ -1,0 +1,5 @@
+{
+  "name": "BioShield Defense",
+  "description": "An offline-first, AI-powered anti-poaching and biodiversity tracking platform featuring real-time threat detection, geospatial obfuscation, and predictive patrol planning.",
+  "requestFramePermissions": []
+}
